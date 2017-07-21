@@ -1,6 +1,7 @@
-Welcome to the ng-simple-grid wiki!
-
-
 진행예정
-1. loading, no-data 커스텀 추가 
-- 리스트 미존재 및 length 가 0 일 때 ng-content 를 이용하여 user 가 커스텀하게 만들 수 있도록
+
+1. grid style 을 user 가 수정 할 수 있도록 제공
+2. grid 병합 동작하도록 구현
+3. demo page 최신화
+4. column 정렬 할 수 있도록 구현
+5. column 에 select-box 표현 할 수 있도록 구현.(할 수 있다면 checkbox, radio 도 추가)
